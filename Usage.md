@@ -1,4 +1,12 @@
 📘 Usage
+
+# MIT License
+
+This project is licensed under the MIT License.  
+See the LICENSE file in the main repository.
+
+https://github.com/MarioCalitri/mario_vcc_3/blob/master/LICENSE
+
 🏠 Home Screen
 
 Browse recipe categories
