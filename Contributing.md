@@ -1,4 +1,5 @@
 📘 Contributing
+
 🤝 How to Contribute
 We welcome contributions of all kinds — code, design, testing, documentation, or ideas.
 🧩 Steps:
