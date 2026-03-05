@@ -1,9 +1,18 @@
 📘 Description
+
 🔥 What Is Feast Forge?
+
 Feast Forge is a cooking companion app built to help home cooks and food enthusiasts manage everything from recipes to timers, measurement conversions, and grocery planning.
 Inspired by the aesthetics of rustic kitchens, the design focuses on warmth, usability, and immersive visuals.
 
+
+
+<img width="599" height="604" alt="Screenshot 2026-03-05 at 1 47 26 PM" src="https://github.com/user-attachments/assets/4e8b50a8-e08c-4cbc-baae-d0e74f42e1f1" />
+
+
+
 ✨ Core Features
+
 🧾 Recipe Storage
 
 Save unlimited recipes
