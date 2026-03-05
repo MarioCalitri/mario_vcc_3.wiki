@@ -1,7 +1,6 @@
 📘 Usage
 
-## License
-This project is licensed under the https://github.com/MarioCalitri/mario_vcc_3/blob/master/LICENSE.
+
 
 🏠 Home Screen
 
@@ -53,3 +52,6 @@ Get estimated cook time
 Add items manually or from recipes
 Check off finished items
 Lists persist between sessions
+
+## License
+This project is licensed under the https://github.com/MarioCalitri/mario_vcc_3/blob/master/LICENSE.
